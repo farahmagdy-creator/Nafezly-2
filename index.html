@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Hassan — Frontend Developer & UI Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER / NAVIGATION
+  ============================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Ahmed Design</a>
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <a href="#" class="nav-link">الرئيسية</a>
+        <a href="#works" class="nav-link">أعمالي</a>
+        <a href="#contact" class="nav-link">تواصل معي</a>
+      </nav>
+      <!-- زر القائمة للهاتف -->
+      <button class="menu-toggle" aria-label="فتح القائمة" onclick="this.classList.toggle('open'); document.querySelector('.nav').classList.toggle('nav--open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==============================
+       HERO SECTION
+  ============================== -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">مرحباً، أنا</p>
+      <h1 class="hero-title">Ahmed Hassan</h1>
+      <p class="hero-subtitle">Frontend Developer &amp; UI Designer</p>
+      <a href="#contact" class="btn btn--primary">تواصل معي</a>
+    </div>
+    <div class="hero-decoration" aria-hidden="true"></div>
+  </section>
+
+  <!-- ==============================
+       ABOUT SECTION
+  ============================== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <h2 class="section-title">نبذة عني</h2>
+      <div class="about-card">
+        <div class="about-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="10" r="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M6 26c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="about-text">
+          مطور واجهات أمامية مهتم بتصميم تجارب استخدام بسيطة وسهلة.
+        </p>
+      </div>
+
+      <!-- مهارات بصرية -->
+      <div class="skills-grid">
+        <div class="skill-chip">HTML &amp; CSS</div>
+        <div class="skill-chip">JavaScript</div>
+        <div class="skill-chip">UI Design</div>
+        <div class="skill-chip">Responsive Design</div>
+        <div class="skill-chip">UX Thinking</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       WORKS SECTION (placeholder)
+  ============================== -->
+  <section class="works" id="works">
+    <div class="container">
+      <h2 class="section-title">أعمالي</h2>
+      <div class="works-grid">
+        <article class="work-card">
+          <div class="work-card__thumb" aria-hidden="true">
+            <span>01</span>
+          </div>
+          <h3 class="work-card__title">مشروع واجهة مستخدم</h3>
+          <p class="work-card__desc">تصميم واجهة تطبيق ويب متجاوب مع تجربة استخدام محسّنة.</p>
+        </article>
+        <article class="work-card">
+          <div class="work-card__thumb" aria-hidden="true">
+            <span>02</span>
+          </div>
+          <h3 class="work-card__title">موقع إلكتروني</h3>
+          <p class="work-card__desc">بناء موقع سريع وخفيف باستخدام HTML وCSS النقي.</p>
+        </article>
+        <article class="work-card">
+          <div class="work-card__thumb" aria-hidden="true">
+            <span>03</span>
+          </div>
+          <h3 class="work-card__title">نظام تصميم</h3>
+          <p class="work-card__desc">بناء مكتبة مكوّنات متسقة ومنظمة لفريق تطوير.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER / CONTACT
+  ============================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Ahmed Design</p>
+        <p class="footer-tagline">Frontend Developer &amp; UI Designer</p>
+      </div>
+      <div class="footer-contact">
+        <h3 class="footer-contact__heading">تواصل معي</h3>
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </span>
+            <a href="mailto:ahmed@example.com" class="contact-link">ahmed@example.com</a>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <a href="tel:01012345678" class="contact-link" dir="ltr">01012345678</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Ahmed Hassan. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
